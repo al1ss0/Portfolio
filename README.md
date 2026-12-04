@@ -37,5 +37,7 @@ O player do "About me" mostra o que está tocando agora (ou a última música) p
 Sem chave, o letreiro mostra o texto padrão. Para testar sem conta, use `LASTFM_MOCK=playing` no `.env.local`.
 Quando publicar (ex.: Vercel), a função `api/now-playing.js` faz o mesmo papel; configure as duas variáveis lá.
 
-O layout é desenhado em 1920×1080 (igual ao frame do Figma) e escala para caber na tela.
-Só versão desktop por enquanto.
+## Desktop e celular
+
+- **Desktop:** o layout é desenhado em 1920×1080 (igual ao frame do Figma) e escala para caber na tela.
+- **Celular:** telas com menos de 768px de largura mostram a versão mobile (frame **Mobile** do Figma), em `src/mobile/MobileSite.jsx` e `src/mobile.css`, com imagens em `public/assets/m/`. Ela só é baixada no celular.
